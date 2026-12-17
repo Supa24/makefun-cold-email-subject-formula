@@ -1,4 +1,8 @@
-"""The Cold-Email Subject Line Formula: name, result, peer, timeframe."""
+"""The Cold-Email Subject Line Formula: name, result, peer, timeframe.
+
+Formula plus filled example stays under 40 words, and the example follows
+the formula slot for slot so a team can refill it for any recipient.
+"""
 
 LINE = (
     "[Name]: [result] for [peer] in [timeframe] — worth a look? "
